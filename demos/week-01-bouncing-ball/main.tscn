@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ddflnbe5lbcl1"]
+
+[ext_resource type="Script" uid="uid://byuyt5v0b8lh7" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://is6hcr37f140" path="res://icon.svg" id="2_0xm2m"]
+
+[node name="Node2D" type="Node2D" unique_id=2063440538]
+script = ExtResource("1_ig7tw")
+speed = 30.0
+
+[node name="Ball" type="Sprite2D" parent="." unique_id=949704892]
+position = Vector2(594, 340)
+texture = ExtResource("2_0xm2m")
